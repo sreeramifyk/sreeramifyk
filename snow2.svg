@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" xmlns:c2pa="http://c2pa.org/manifest">
 <style>
 .f{animation:fall linear infinite}
-.s{fill:#9ec5e8;animation:sway ease-in-out infinite alternate}
+.s{fill:white;animation: ease-in-out infinite alternate}
 @keyframes fall{to{transform:translateY(416px)}}
 @keyframes sway{from{transform:translateX(0)}to{transform:translateX(var(--s))}}
 </style>
