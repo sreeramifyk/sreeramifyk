@@ -1,2 +1,3 @@
 
-![Happy 2027](./snow2.svg)
+![Happy 2027](./snow.svg)
+![santa](./santa.svg)
